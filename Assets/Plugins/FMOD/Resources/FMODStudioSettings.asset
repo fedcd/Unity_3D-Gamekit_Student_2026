@@ -682,7 +682,7 @@ MonoBehaviour:
   switchSettingsMigration: 1
   HasSourceProject: 0
   HasPlatforms: 0
-  sourceProjectPath: 
+  sourceProjectPath: "../../Users/a23eliwi/OneDrive - H\xF6gskolan i Sk\xF6vde/Desktop/FMODFMOD/FMODFMODFMOD/FMODFMOD.fspro"
   sourceBankPath: Assets/Plugins/FMOD/Banks/Desktop
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
@@ -705,8 +705,7 @@ MonoBehaviour:
   VirtualChannelSettings: []
   RealChannelSettings: []
   Plugins: []
-  MasterBanks:
-  - Master
+  MasterBanks: []
   Banks: []
   BanksToLoad: []
   LiveUpdatePort: 9264
@@ -717,8 +716,8 @@ MonoBehaviour:
   StopEventsOutsideMaxDistance: 0
   BoltUnitOptionsBuildPending: 0
   EnableErrorCallback: 0
-  SharedLibraryUpdateStage: 0
-  SharedLibraryTimeSinceStart: 0
+  SharedLibraryUpdateStage: 3
+  SharedLibraryTimeSinceStart: 98.0056214
   CurrentVersion: 131859
   HideSetupWizard: 0
   LastEventReferenceScanVersion: 131859
